@@ -9,7 +9,7 @@
     "url": "https://github.com/logocomune/maclookup-js.git"
   },
   "dependencies": {
-    "axios": "^0.20.0",
+    "axios": "^0.30.2",
     "lru-cache": "^6.0.0"
   },
   "devDependencies": {
