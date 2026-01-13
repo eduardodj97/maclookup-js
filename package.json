@@ -13,12 +13,12 @@
     "lru-cache": "^6.0.0"
   },
   "devDependencies": {
-    "eslint": "^7.13.0",
+    "eslint": "^9.39.1",
     "eslint-config-standard": "^16.0.2",
     "eslint-plugin-import": "^2.22.1",
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-promise": "^4.2.1",
-    "mocha": "^8.2.1"
+    "mocha": "^11.7.5"
   },
   "scripts": {
     "test": "_mocha --recursive"
